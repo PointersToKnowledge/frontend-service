@@ -1,0 +1,28 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: #333;
+  background-color: #f9f9f9;
+}
+
+a {
+  color: #0066cc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Reset some default styles */
+h1, h2, h3, h4, h5, h6 {
+  margin-top: 0;
+}
+
+/* Add some basic spacing */
+p {
+  margin-top: 0;
+}
